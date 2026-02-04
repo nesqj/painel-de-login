@@ -1,0 +1,17 @@
+/* Agrupamento dos inputs */
+.form-input {
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+}
+
+/* Checkbox */
+.form-checkbox {
+  color: #ffffff;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 0;
+  background-color: transparent;
+}

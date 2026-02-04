@@ -1,0 +1,96 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #2e2c30;
+}
+
+/* Centralização padrão (Login usa login-wrapper, Register usa painel-login) */
+.painel-login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container do formulário */
+.form-container {
+  height: 280px;
+  width: 400px;
+  padding: 48px 36px 36px;
+  background-color: #210e3b;
+  border: 2px solid #1fabfc;
+  border-radius: 14px;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* ✅ CENTRALIZA TUDO */
+  justify-content: center;  /* ✅ CENTRALIZA VERTICALMENTE */
+  gap: 12px;
+}
+/* Logo */
+.logo {
+  position: absolute;
+  width: 40px;
+  top: 15px;
+  left: 15px;
+  background-color: transparent;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+
+/* Inputs */
+.input-text {
+  width: 250px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ffffff;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.input-text::placeholder {
+  color: #d9d9d9;
+}
+
+/* Ações (botões) */
+.form-actions {
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+/* Botões base */
+.btn {
+  background-color: transparent;
+  padding: 10px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  min-width: 75px;
+}
+
+/* Botões específicos */
+.btn-login {
+  background-color: #1fabfc;
+  color: white;
+}
+
+.btn-newuser {
+  background-color: #ee0fc9;
+  color: white;
+}
+
+/* Hover */
+.btn:hover {
+  opacity: 0.9;
+}
